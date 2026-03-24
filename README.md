@@ -41,7 +41,7 @@ Add to your `build.gradle.kts`:
 
 ```kotlin
 plugins {
-    id("com.bytehide.shield") version "1.1.2"
+    id("com.bytehide.shield") version "1.1.3"
 }
 
 shield {
@@ -53,7 +53,7 @@ Or in `build.gradle` (Groovy):
 
 ```groovy
 plugins {
-    id 'com.bytehide.shield' version '1.1.2'
+    id 'com.bytehide.shield' version '1.1.3'
 }
 
 shield {
@@ -64,7 +64,7 @@ shield {
 ### Standalone CLI
 
 ```bash
-curl -fsSL https://repo1.maven.org/maven2/com/bytehide/shield/shield-java-cli/1.1.2/shield-java-cli-1.1.2.jar -o shield-cli.jar
+curl -fsSL https://repo1.maven.org/maven2/com/bytehide/shield/shield-java-cli/1.1.3/shield-java-cli-1.1.3.jar -o shield-cli.jar
 java -jar shield-cli.jar -c config.json
 ```
 
